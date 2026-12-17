@@ -27,7 +27,7 @@ public class FindSecondLargest
 				sSmallest = smallest;
 				smallest = arr[i];
 			}
-			else if(arr[i] > smallest && arr[i] < sSmallest)
+			else if(arr[i] != smallest && arr[i] < sSmallest)  // arr[i] > smallest
 			{
 				sSmallest = arr[i];
 			}
