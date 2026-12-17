@@ -45,7 +45,7 @@ public class Implementation
 //		preorder(a);
 		
 //		System.out.println();
-//		System.out.println(size(a));
+		System.out.println(size(a));
 //		System.out.println(sum(a));
 //		System.out.println(product(a));
 //		System.out.println(nonZeroProduct(a));
