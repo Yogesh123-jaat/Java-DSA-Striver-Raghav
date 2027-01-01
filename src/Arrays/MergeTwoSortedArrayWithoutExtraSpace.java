@@ -12,8 +12,8 @@ public class MergeTwoSortedArrayWithoutExtraSpace
 		
 		int[] c = new int[a.length + b.length];
 		
-//		mergeBrute(a,b,c);
-//		mergeOptimal(a,b);   // TC : O(min(n,m)) + O(nlogn) + O(mlogm) SC: O(1)
+		mergeBrute(a,b,c);
+		mergeOptimal(a,b);   // TC : O(min(n,m)) + O(nlogn) + O(mlogm) SC: O(1)
 		mergeOptimalTwo(a,b);  // TC : O(log2n+m) * O(n+m) SC : O(1)
 		
 		System.out.println(Arrays.toString(a));
