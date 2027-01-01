@@ -6,8 +6,8 @@ public class IntersectionOfTwoSortedArray
 {
 	public static void main(String[] args) 
 	{
-		int[] nums1 = {1,2,2,3,5};
-		int[] nums2 = {1,2,7};
+		int[] nums1 = {1,2,2,1};
+		int[] nums2 = {2,2};
 		
 		System.out.println(intersectionArrayBrute(nums1 , nums2));  // TC : O(n1*n2) SC : O(n2)
 		System.out.println(intersectionArrayOptimal(nums1 , nums2));  // TC : O(n1+n2) SC : O(n1+n2)
