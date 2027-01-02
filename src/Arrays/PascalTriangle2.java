@@ -10,6 +10,23 @@ public class PascalTriangle2
 		{
 			System.out.print(funNcRBrute(n-1 , c-1) + " ");
 		}
+		System.out.println();
+		
+		optimal(n);   // TC : O(N) SC : O(1)
+	}
+	
+	public static void optimal(int n)
+	{
+		int ans = 1;
+		System.out.print(ans + " ");
+		
+		for(int i = 1; i < n; i++)
+		{
+			ans = ans * (n-i);
+			ans = ans/i;
+			
+			System.out.print(ans + " ");
+		}
 	}
 	
 	public static int funNcRBrute(int n , int r)
